@@ -775,6 +775,30 @@
       "wm-received": "2026-10-17T22:28:55Z",
       "wm-source": "https://brid.gy/like/bluesky/did:plc:oszui3uk43smfv7nihtli3pq/at%253A%252F%252Fdid%253Aplc%253Aoszui3uk43smfv7nihtli3pq%252Fapp.bsky.feed.post%252F3my3l7ga6yc2d/did%253Aplc%253Au7xdvvt2zpeaj5xke4esgcnb",
       "wm-target": "https://nawashiro.dev/posts/20261017-pass"
+    },
+    {
+      "author": {
+        "name": "Nighthaven⛺︎",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:aajyn6qzw67cnmwf7zxzbjdy/bafkreidg3iq2pag5a6uxnaohnkw42vz7rywkdob7t4hx24vh5pexdce6la"
+      },
+      "url": "https://bsky.app/profile/nawashiro.dev/post/3mxiy4qpssk2j#liked_by_did:plc:aajyn6qzw67cnmwf7zxzbjdy",
+      "wm-id": 2062835,
+      "wm-property": "like-of",
+      "wm-received": "2026-12-09T20:05:59Z",
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:oszui3uk43smfv7nihtli3pq/at%253A%252F%252Fdid%253Aplc%253Aoszui3uk43smfv7nihtli3pq%252Fapp.bsky.feed.post%252F3mxiy4qpssk2j/did%253Aplc%253Aaajyn6qzw67cnmwf7zxzbjdy",
+      "wm-target": "https://nawashiro.dev/posts/20261010-nawashiro-s-introduction-to-reading-classical-chinese-texts-in-html"
+    },
+    {
+      "author": {
+        "name": "Nighthaven⛺︎",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:aajyn6qzw67cnmwf7zxzbjdy/bafkreidg3iq2pag5a6uxnaohnkw42vz7rywkdob7t4hx24vh5pexdce6la"
+      },
+      "url": "https://bsky.app/profile/nawashiro.dev/post/3mxiy4qpssk2j#reposted_by_did:plc:aajyn6qzw67cnmwf7zxzbjdy",
+      "wm-id": 2062836,
+      "wm-property": "repost-of",
+      "wm-received": "2026-12-09T20:06:00Z",
+      "wm-source": "https://brid.gy/repost/bluesky/did:plc:oszui3uk43smfv7nihtli3pq/at%253A%252F%252Fdid%253Aplc%253Aoszui3uk43smfv7nihtli3pq%252Fapp.bsky.feed.post%252F3mxiy4qpssk2j/did%253Aplc%253Aaajyn6qzw67cnmwf7zxzbjdy",
+      "wm-target": "https://nawashiro.dev/posts/20261010-nawashiro-s-introduction-to-reading-classical-chinese-texts-in-html"
     }
   ],
   "version": 1
