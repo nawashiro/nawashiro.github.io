@@ -799,6 +799,18 @@
       "wm-received": "2026-12-09T20:06:00Z",
       "wm-source": "https://brid.gy/repost/bluesky/did:plc:oszui3uk43smfv7nihtli3pq/at%253A%252F%252Fdid%253Aplc%253Aoszui3uk43smfv7nihtli3pq%252Fapp.bsky.feed.post%252F3mxiy4qpssk2j/did%253Aplc%253Aaajyn6qzw67cnmwf7zxzbjdy",
       "wm-target": "https://nawashiro.dev/posts/20261010-nawashiro-s-introduction-to-reading-classical-chinese-texts-in-html"
+    },
+    {
+      "author": {
+        "name": "椎野（si-no）",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:u7xdvvt2zpeaj5xke4esgcnb/bafkreia254vz6gn3ffk5pvfhok2nsb7t3tvredmovfro5vapyai3cwgp6a"
+      },
+      "url": "https://bsky.app/profile/nawashiro.dev/post/3n5heplcpzp2g#liked_by_did:plc:u7xdvvt2zpeaj5xke4esgcnb",
+      "wm-id": 2068785,
+      "wm-property": "like-of",
+      "wm-received": "2026-12-25T06:32:02Z",
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:oszui3uk43smfv7nihtli3pq/at%253A%252F%252Fdid%253Aplc%253Aoszui3uk43smfv7nihtli3pq%252Fapp.bsky.feed.post%252F3n5heplcpzp2g/did%253Aplc%253Au7xdvvt2zpeaj5xke4esgcnb",
+      "wm-target": "https://nawashiro.dev/posts/20261225-0935"
     }
   ],
   "version": 1
