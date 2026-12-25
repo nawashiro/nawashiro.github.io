@@ -22,11 +22,12 @@ import {
   extractPSummaryFromHast,
   type HastNode,
 } from "./post-summary";
+import { normalizePostTitle, resolvePostDisplayTitle } from "./post-title";
 const postsDirectory = path.join(process.cwd(), "posts");
 const postImageOrigin = "https://img.nawashiro.dev/attachments/";
 
 type PostFrontMatter = PostTimestamps & {
-  title: string;
+  title?: string;
   image?: string;
   tags?: string[];
   [key: string]: unknown;
@@ -34,15 +35,17 @@ type PostFrontMatter = PostTimestamps & {
 
 export type PostMeta = PostFrontMatter & {
   id: string;
+  displayTitle: string;
 };
 
 export type BackLink = {
-  title: string;
+  displayTitle: string;
   id: string;
 };
 
 export type PostData = PostFrontMatter & {
   id: string;
+  displayTitle: string;
   contentHtml: string;
   pSummary?: string;
   backLinks: BackLink[];
@@ -80,11 +83,18 @@ function getPostBasicData(fileName: string) {
     fileContents.replaceAll(/(\[.+?\]\([a-z0-9\-]+)\.md(\))/g, "$1$2"),
   ) as GrayMatterFile<string> & { data: PostFrontMatter };
   readPostTimestamps(matterResult.data, fileName);
+  const title = normalizePostTitle(matterResult.data.title);
+  if (title === undefined) {
+    delete matterResult.data.title;
+  } else {
+    matterResult.data.title = title;
+  }
 
   return {
     id,
     fileContents,
     matterResult,
+    displayTitle: resolvePostDisplayTitle(id, title),
   };
 }
 
@@ -97,10 +107,11 @@ function omitFrontMatterDescription(data: PostFrontMatter) {
 export function getSortedPostsData(): PostMeta[] {
   const fileNames = fs.readdirSync(postsDirectory).filter((fileName) => fileName.endsWith('.md'));
   const allPostsData = fileNames.map((fileName) => {
-    const { id, matterResult } = getPostBasicData(fileName);
+    const { id, matterResult, displayTitle } = getPostBasicData(fileName);
     return {
-      id,
       ...omitFrontMatterDescription(matterResult.data),
+      id,
+      displayTitle,
     };
   });
 
@@ -113,10 +124,11 @@ export function getIndexPagesData(): PostMeta[] {
     .filter((fileName) => fileName.endsWith('.md') && /categories-.+\.md$/.test(fileName));
 
   const indexPosts = fileNames.map((fileName) => {
-    const { id, matterResult } = getPostBasicData(fileName);
+    const { id, matterResult, displayTitle } = getPostBasicData(fileName);
     return {
-      id,
       ...omitFrontMatterDescription(matterResult.data),
+      id,
+      displayTitle,
     };
   });
 
@@ -374,7 +386,7 @@ export function resolveOgImageUrl(
 }
 
 export async function getPostData(id: string, target: "page" | "feed" = "page"): Promise<PostData> {
-  const { matterResult } = getPostBasicData(`${id}.md`);
+  const { matterResult, displayTitle } = getPostBasicData(`${id}.md`);
 
   const { contentHtml, pSummary } = await renderMarkdownDocument(
     matterResult.content,
@@ -398,15 +410,16 @@ export async function getPostData(id: string, target: "page" | "feed" = "page"):
     .filter(({ fileContents }) =>
       fileContents.match(new RegExp(`\\[.+?\\]\\(${id}\\.md\\)`)),
     )
-    .map(({ id, matterResult }) => ({
-      title: String(matterResult.data.title),
-      id: id,
+    .map(({ id, displayTitle }) => ({
+      displayTitle,
+      id,
     }));
 
   return {
     id,
     contentHtml,
     ...omitFrontMatterDescription(matterResult.data),
+    displayTitle,
     ...(pSummary ? { pSummary } : {}),
     backLinks,
     imageUrl,
@@ -462,7 +475,7 @@ export async function generateRssFeed() {
     const url = `${siteURL}/posts/${post.id}`;
 
     feed.addItem({
-      title: String(post.title),
+      title: post.displayTitle,
       id: url,
       link: url,
       description: postData.pSummary || generateExcerpt(postData.contentHtml),

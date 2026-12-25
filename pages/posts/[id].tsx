@@ -105,13 +105,13 @@ export default function Post({ id, postData, webmentions }: PostProps) {
 
   return (
     <Layout
-      title={postData.title}
+      title={postData.displayTitle}
       blog={id}
       postDescription={description}
       imageUrl={postData.imageUrl}
     >
       <Head>
-        <title>{postData.title}</title>
+        <title>{postData.displayTitle}</title>
         <meta property="article:published_time" content={publishedDate} />
         <meta property="article:modified_time" content={updatedDate} />
         <meta property="article:author" content="Nawashiro" />
@@ -138,7 +138,7 @@ export default function Post({ id, postData, webmentions }: PostProps) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "BlogPosting",
-              headline: postData.title,
+              headline: postData.displayTitle,
               description: description,
               datePublished: publishedDate,
               dateModified: updatedDate,
@@ -164,7 +164,9 @@ export default function Post({ id, postData, webmentions }: PostProps) {
 
       <SectionLayout>
         <article className="h-entry">
-          <h1 className="p-name"><TwemojiText text={postData.title} /></h1>
+          {postData.title && (
+            <h1 className="p-name"><TwemojiText text={postData.title} /></h1>
+          )}
           <dl className={cx(utilStyles.lightBlogText, utilStyles.lightText, "grid", "grid-cols-[5rem_1fr]", "gap-x-2")}>
             <dt>Published</dt><dd><Date dateString={publishedDate} kind="published" /></dd>
             <dt>Updated</dt><dd><Date dateString={updatedDate} kind="updated" /></dd>
@@ -197,10 +199,10 @@ export default function Post({ id, postData, webmentions }: PostProps) {
           <>
             <h2>バックリンク</h2>
             <ul>
-              {postData.backLinks.map(({ id, title }) => (
+              {postData.backLinks.map(({ id, displayTitle }) => (
                 <li key={id} className="list-disc ml-8">
                   <Link href={id} className="underline text-accent-content">
-                    <TwemojiText text={title} />
+                    <TwemojiText text={displayTitle} />
                   </Link>
                 </li>
               ))}

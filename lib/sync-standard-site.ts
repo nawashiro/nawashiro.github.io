@@ -5,10 +5,11 @@ import { readdirSync, readFileSync, write, writeFileSync } from "fs";
 import matter from "gray-matter";
 import { extractPostSummary } from "./post-summary";
 import { readPostTimestamps, type PostTimestamps } from "./post-timestamps";
+import { resolvePostDisplayTitle } from "./post-title";
 const MAPPING_PATH = "lib/data/standard-site.json";
 
 type StandardSiteFrontMatter = PostTimestamps & {
-  title: string;
+  title?: string;
   tags?: string[];
 };
 
@@ -23,7 +24,7 @@ export function buildStandardDocumentRecord(
   return {
     $type: documentCollection,
     site: publicationUri,
-    title: fm.title,
+    title: resolvePostDisplayTitle(slug, fm.title),
     path: `/posts/${slug}`,
     publishedAt: new Date(timestamps.published).toISOString(),
     updatedAt: new Date(timestamps.updated).toISOString(),

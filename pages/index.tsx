@@ -208,10 +208,10 @@ export default function Home({
         <section>
           <h2>Categories</h2>
           <ul className="space-y-3">
-            {indexPagesData.map(({ id, title }) => (
+            {indexPagesData.map(({ id, displayTitle }) => (
               <li key={id}>
                 <Link className="link link-hover text-lg" href={`/posts/${id}`}>
-                  <TwemojiText text={title} />
+                  <TwemojiText text={displayTitle} />
                 </Link>
               </li>
             ))}
@@ -221,13 +221,13 @@ export default function Home({
         <section>
           <h2>All Pages</h2>
           <ul className="h-feed hfeed space-y-3">
-            {allPostsData.map(({ id, published, title }) => (
+            {allPostsData.map(({ id, published, title, displayTitle }) => (
               <li className="h-entry hentry" key={id}>
                 <Link
-                  className="link link-hover text-lg u-url p-name entry-title"
+                  className={`link link-hover text-lg u-url${title ? " p-name entry-title" : ""}`}
                   href={`/posts/${id}`}
                 >
-                  <TwemojiText text={title} />
+                  <TwemojiText text={displayTitle} />
                 </Link>
                 <p className="text-sm text-base">
                   <Date dateString={published} kind="published" />

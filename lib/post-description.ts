@@ -1,5 +1,5 @@
 export type PostDescriptionInput = {
-  title: string;
+  displayTitle: string;
   contentHtml: string;
   pSummary?: string;
 };
@@ -11,5 +11,5 @@ export function resolvePostDescription(
 
   return postData.contentHtml
     ? postData.contentHtml.replace(/<[^>]*>/g, "").substring(0, 120) + "..."
-    : `${postData.title} - Nawashiroのブログ記事`;
+    : `${postData.displayTitle} - Nawashiroのブログ記事`;
 }

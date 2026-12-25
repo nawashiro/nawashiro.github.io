@@ -53,7 +53,7 @@ graph TD;
 test("prefers p-summary and preserves the existing page fallback", () => {
   expect(
     resolvePostDescription({
-      title: "タイトル",
+      displayTitle: "タイトル",
       pSummary: "明示した概要",
       contentHtml: "本文の自動概要",
     }),
@@ -61,17 +61,24 @@ test("prefers p-summary and preserves the existing page fallback", () => {
 
   expect(
     resolvePostDescription({
-      title: "タイトル",
+      displayTitle: "タイトル",
       contentHtml: "本文の自動概要",
     }),
   ).toBe("本文の自動概要...");
 
   expect(
     resolvePostDescription({
-      title: "タイトル",
+      displayTitle: "タイトル",
       contentHtml: "",
     }),
   ).toBe("タイトル - Nawashiroのブログ記事");
+
+  expect(
+    resolvePostDescription({
+      displayTitle: "つぶやき-7c22",
+      contentHtml: "",
+    }),
+  ).toBe("つぶやき-7c22 - Nawashiroのブログ記事");
 });
 
 test("uses p-summary for ATProto descriptions and omits absent summaries", () => {
@@ -101,4 +108,25 @@ test("uses p-summary for ATProto descriptions and omits absent summaries", () =>
   expect(withSummary.description).toBe("共有用の概要");
   expect(withoutSummary).not.toHaveProperty("description");
   expect(withoutSummary.tags).toEqual(["coffee"]);
+});
+
+test("uses the display title fallback for titleless standard.site records", () => {
+  const record = buildStandardDocumentRecord(
+    "site.standard.document",
+    "at://did:plc:example/site.standard.publication/pub",
+    "20251212-example",
+    {
+      title: "",
+      published: "2026-09-16",
+      updated: "2026-09-18T09:00:00+09:00",
+      tags: ["coffee"],
+    },
+    "共有用の概要",
+  );
+
+  expect(record.title).toBe("つぶやき-7c22");
+  expect(record.description).toBe("共有用の概要");
+  expect(record.publishedAt).toBe("2026-09-16T00:00:00.000Z");
+  expect(record.updatedAt).toBe("2026-09-18T00:00:00.000Z");
+  expect(record.tags).toEqual(["coffee"]);
 });
