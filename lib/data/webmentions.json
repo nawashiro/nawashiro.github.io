@@ -811,6 +811,30 @@
       "wm-received": "2026-12-25T06:32:02Z",
       "wm-source": "https://brid.gy/like/bluesky/did:plc:oszui3uk43smfv7nihtli3pq/at%253A%252F%252Fdid%253Aplc%253Aoszui3uk43smfv7nihtli3pq%252Fapp.bsky.feed.post%252F3n5heplcpzp2g/did%253Aplc%253Au7xdvvt2zpeaj5xke4esgcnb",
       "wm-target": "https://nawashiro.dev/posts/20261225-0935"
+    },
+    {
+      "author": {
+        "name": "S.H.@Haloはいいぞ",
+        "photo": "https://avatars.webmention.io/media.gamelinks007.net/7c16b7f52d544f3b3c4be4c0e823aa16f18ec77b635a705b5006e00555d8fe46.png"
+      },
+      "url": "https://gamelinks007.net/@nawashiro/117844210255480814#favorited-by-1",
+      "wm-id": 2069003,
+      "wm-property": "like-of",
+      "wm-received": "2026-12-26T03:35:46Z",
+      "wm-source": "https://brid.gy/like/mastodon/@nawashiro@gamelinks007.net/117844210255480814/1",
+      "wm-target": "https://nawashiro.dev/posts/20261225-0935"
+    },
+    {
+      "author": {
+        "name": "鈴谷",
+        "photo": "https://avatars.webmention.io/media.gamelinks007.net/a059b70624d07392ac4eea04888827b7ddf31422948ac82d20db66a704076307.png"
+      },
+      "url": "https://gamelinks007.net/@nawashiro/117844210255480814#favorited-by-112326307176292913",
+      "wm-id": 2069004,
+      "wm-property": "like-of",
+      "wm-received": "2026-12-26T03:35:46Z",
+      "wm-source": "https://brid.gy/like/mastodon/@nawashiro@gamelinks007.net/117844210255480814/112326307176292913",
+      "wm-target": "https://nawashiro.dev/posts/20261225-0935"
     }
   ],
   "version": 1
