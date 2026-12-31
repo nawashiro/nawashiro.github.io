@@ -9,7 +9,9 @@
     "test": "playwright test --config=playwright.unit.config.ts",
     "typecheck": "tsc --noEmit",
     "test:e2e": "npm run build && playwright test --config=playwright.config.ts",
-    "webmentions:sync": "ts-node --compiler-options '{\"module\":\"CommonJS\",\"moduleResolution\":\"Node\"}' --transpile-only scripts/sync-webmentions.ts"
+    "webmentions:sync": "ts-node --compiler-options '{\"module\":\"CommonJS\",\"moduleResolution\":\"Node\"}' --transpile-only scripts/sync-webmentions.ts",
+    "publication:notify": "npx tsx scripts/notify-publication.ts",
+    "publication:seed": "npx tsx scripts/seed-outbound-webmentions.ts"
   },
   "dependencies": {
     "@twemoji/api": "15.1.0",
@@ -19,6 +21,7 @@
     "gray-matter": "^4.0.3",
     "mermaid-isomorphic": "3.1.0",
     "next": "^15.3.1",
+    "parse5": "^7.1.2",
     "playwright": "1.57.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
