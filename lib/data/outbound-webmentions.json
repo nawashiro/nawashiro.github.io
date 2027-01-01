@@ -1,0 +1,2945 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "source": "https://nawashiro.dev/posts/20230911-misskey-client",
+      "target": "https://nawashiro.github.io/ashiga-kayui/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20240325-engineer-meeting-hackathon-nos-hagaki",
+      "target": "https://atasinti.chu.jp/dad3/archives/70297",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20240325-engineer-meeting-hackathon-nos-hagaki",
+      "target": "https://nos-hagaki.vercel.app/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20240325-engineer-meeting-hackathon-nos-hagaki",
+      "target": "https://nostr.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20240325-engineer-meeting-hackathon-nos-hagaki",
+      "target": "https://vr-lifemagazine.com/vr-engineer-meeting-hackathon-0-presentation/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20240325-engineer-meeting-hackathon-nos-hagaki",
+      "target": "https://youtu.be/Q28jUVoY0GY?t=3063",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20240708-read-variance-sns-meeting-nostr-and-atproto-by-shreyan-jain",
+      "target": "https://shreyanjain.net/2024/07/05/nostr-and-atproto.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20240908-engineer-meeting-png-hackathon-udon-zettelkasten-system",
+      "target": "https://youtu.be/g-nOOdrUqO0?t=967",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241207-a-revenge-manual-for-those-who-hate-someone",
+      "target": "https://yahoo.jp/XbGh8d",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241208-dementia-is-not-a-mysterious-frightening-disease",
+      "target": "https://yahoo.jp/J8HBmZr",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241208-soul-driver",
+      "target": "https://yahoo.jp/rU_qmB",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241210-digital-gerden",
+      "target": "https://maggieappleton.com/garden-history",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241210-digital-gerden",
+      "target": "https://obsidian.md/publish",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241210-digital-gerden",
+      "target": "https://stephango.com/file-over-app",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-atomic-bomb-survivor-health-record",
+      "target": "https://kotobank.jp/word/%E8%A2%AB%E7%88%86%E8%80%85%E5%81%A5%E5%BA%B7%E6%89%8B%E5%B8%B3-612141#w-2098891",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-atomic-bomb-survivor-health-record",
+      "target": "https://laws.e-gov.go.jp/law/406AC0000000117",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-barrier-free-reading-raw",
+      "target": "https://jpo.or.jp/topics/2024/04/240401.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-barrier-free-reading-raw",
+      "target": "https://laws.e-gov.go.jp/law/501AC0100000049",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-barrier-free-reading-raw",
+      "target": "https://waic.jp/docs/jis2016/understanding/201604/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-barrier-free-reading-raw",
+      "target": "https://waic.jp/resource/jis-x-8341-3-2016/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-barrier-free-reading-raw",
+      "target": "https://www.digital.go.jp/resources/introduction-to-web-accessibility-guidebook",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-barrier-free-reading-raw",
+      "target": "https://www.jepa.or.jp/ebookpedia/202205_5632/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-barrier-free-reading-raw",
+      "target": "https://www.mext.go.jp/a_menu/ikusei/gakusyushien/mext_01304.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-barrier-free-reading-raw",
+      "target": "https://www.w3.org/TR/WCAG20/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-barrier-free-reading-raw",
+      "target": "https://yahoo.jp/ceTLrtW",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-developmental-disabilities",
+      "target": "https://kotobank.jp/word/%E7%99%BA%E9%81%94%E9%9A%9C%E5%AE%B3-187184#w-1577680",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-disabled-people",
+      "target": "https://kotobank.jp/word/%E9%9A%9C%E5%AE%B3%E8%80%85-530785#w-1545203",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-disabled-people",
+      "target": "https://www.jsrpd.jp/wp-content/uploads/2019/12/2003houkoku.pdf",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-disabled-people",
+      "target": "https://www.mofa.go.jp/mofaj/fp/hr_ha/page22_000899.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-hunchback",
+      "target": "https://yahoo.jp/4_d_p5",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-list-of-actions-that-can-be-taken-to-combat-reading-disabilities",
+      "target": "https://laws.e-gov.go.jp/law/501AC0100000049",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-list-of-actions-that-can-be-taken-to-combat-reading-disabilities",
+      "target": "https://www.mext.go.jp/a_menu/ikusei/gakusyushien/mext_01304.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-list-of-actions-that-can-be-taken-to-combat-reading-disabilities",
+      "target": "https://www.shogakukan.co.jp/closeups/475675",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241214-list-of-actions-that-can-be-taken-to-combat-reading-disabilities",
+      "target": "https://yahoo.jp/ceTLrtW",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241215-complex-post-traumatic-stress-disorder",
+      "target": "https://www.asahi.com/articles/ASPB15FXZPB1UTIL02F.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241215-complex-post-traumatic-stress-disorder",
+      "target": "https://www.ncnp.go.jp/activities/ar-2023-02.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241215-complex-post-traumatic-stress-disorder",
+      "target": "https://yahoo.jp/SVokTV",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241215-developmental-coordination-disorder",
+      "target": "https://kotobank.jp/word/%E7%99%BA%E9%81%94%E6%80%A7%E5%8D%94%E8%AA%BF%E9%81%8B%E5%8B%95%E9%9A%9C%E5%AE%B3-189047#w-189047",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-beatless",
+      "target": "https://bookclub.kodansha.co.jp/product?item=0000210924",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-beatless",
+      "target": "https://yahoo.jp/vbt87r",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-biblia-used-bookstore-casebook-6",
+      "target": "https://yahoo.jp/mhGntv",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-hello-world",
+      "target": "https://yahoo.jp/kDrnzC",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-introduction-to-modern-ethics",
+      "target": "https://yahoo.jp/7nRJq2",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-metaverse-evolution",
+      "target": "https://yahoo.jp/5ypqd4",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-silent-little-boy",
+      "target": "https://yahoo.jp/fAcxYJ",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-the-dream-of-evangelion-the-illusion-of-the-evolution-of-the-engels",
+      "target": "https://yahoo.jp/zFN8JJ",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-the-three-body-problem-0",
+      "target": "https://yahoo.jp/6BREi8",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-the-three-body-problem-1",
+      "target": "https://yahoo.jp/3vaGRW",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-the-three-body-problem-2",
+      "target": "https://yahoo.jp/apimnm",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-the-three-body-problem-3",
+      "target": "https://yahoo.jp/WJj_5j",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-the-three-body-problem-4",
+      "target": "https://yahoo.jp/skgU5c",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-the-three-body-problem-5",
+      "target": "https://yahoo.jp/gXG96Z",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-the-three-body-problem-x",
+      "target": "https://yahoo.jp/QFSHdM",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241217-we-loved-the-city",
+      "target": "https://yahoo.jp/j8QRyy",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-colour-sense",
+      "target": "https://kotobank.jp/dictionary/britannica/700/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-colour-sense",
+      "target": "https://kotobank.jp/dictionary/kateiigaku/21/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-dyschromatopsia",
+      "target": "https://cudo.jp/?page_id=76",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-dyschromatopsia",
+      "target": "https://cudo.jp/?page_id=84",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-dyschromatopsia",
+      "target": "https://kotobank.jp/dictionary/daijisen/1388/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-dyschromatopsia",
+      "target": "https://www.color.t-kougei.ac.jp/content/file/collab_g180514.pdf",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-dyschromatopsia",
+      "target": "https://www.nig.ac.jp/color/mou.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-wcag20-visual-audio-contrast-without-color",
+      "target": "https://waic.jp/docs/WCAG-TECHS/F81",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-wcag20-visual-audio-contrast-without-color",
+      "target": "https://waic.jp/docs/WCAG-TECHS/G111",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-wcag20-visual-audio-contrast-without-color",
+      "target": "https://waic.jp/docs/WCAG-TECHS/G14",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-wcag20-visual-audio-contrast-without-color",
+      "target": "https://waic.jp/docs/WCAG-TECHS/G182",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-wcag20-visual-audio-contrast-without-color",
+      "target": "https://waic.jp/docs/WCAG-TECHS/G183",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-wcag20-visual-audio-contrast-without-color",
+      "target": "https://waic.jp/docs/WCAG-TECHS/G205",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-wcag20-visual-audio-contrast-without-color",
+      "target": "https://waic.jp/translations/UNDERSTANDING-WCAG20/visual-audio-contrast-without-color.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-wcag20-visual-audio-contrast-without-color",
+      "target": "https://waic.jp/translations/WCAG-TECHS/F13",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241223-wcag20-visual-audio-contrast-without-color",
+      "target": "https://waic.jp/translations/WCAG-TECHS/F73",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241228-to-those-of-you-living-after-3-11",
+      "target": "https://yahoo.jp/X24b9A",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241230-lessons-to-read-when-you-are-harmed",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241230-lessons-to-read-when-you-are-harmed",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241230-lessons-to-read-when-you-are-harmed",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mr35oreswe22",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20241230-lessons-to-read-when-you-are-harmed",
+      "target": "https://gamelinks007.net/@nawashiro/116951983745216785",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250104-english-learning-note",
+      "target": "https://yahoo.jp/MVqj2P",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250105-take-notes",
+      "target": "https://yahoo.jp/K--iB6",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250127-sophie-calle-with-death-focus-on",
+      "target": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BB%E3%82%AB%E3%83%AB",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250127-sophie-calle-with-death-focus-on",
+      "target": "https://mimt.jp/ex/ls2024/sophie-calle/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250127-sophie-calle-with-death-focus-on",
+      "target": "https://x.com/Leafsketch71894/status/1883844256487596150",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250127-sophie-calle-with-death-focus-on",
+      "target": "https://yahoo.jp/KwyPQ4",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-1-concept",
+      "target": "https://nawashiro.booth.pm/items/6082934",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-1-concept",
+      "target": "https://vrchat.com/home/launch?worldId=wrld_b6c40f25-1670-4e73-849e-d8b5f4794951",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-1-concept",
+      "target": "https://www.nicovideo.jp/watch/sm44670256",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-2",
+      "target": "https://www.nicovideo.jp/watch/sm45211303",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-4",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-4",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-4",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3ms2xu2cecc2r",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-4",
+      "target": "https://gamelinks007.net/@nawashiro/117023625506585929",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-4",
+      "target": "https://www.ku6dra.stream/blog/multithreading-in-udon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250202-philosophy-dialog-event-by-usable-udon-gimmick-made-story-4",
+      "target": "https://www.nicovideo.jp/watch/sm46616660",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250212-the-three-body-problem-conclusion",
+      "target": "https://yahoo.jp/3vaGRW",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-1-write-ice-shader",
+      "target": "https://nn-hokuson.hatenablog.com/entry/2018/02/15/140037",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-2-highlight-outline",
+      "target": "https://nn-hokuson.hatenablog.com/entry/2018/02/15/140037",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-3-create-stained-glass",
+      "target": "https://nn-hokuson.hatenablog.com/entry/2018/02/15/140037",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-3-create-stained-glass",
+      "target": "https://warp.ndl.go.jp/info:ndljp/pid/8315893/www.tele.soumu.go.jp/horei/reiki_honbun/72ab2105001.html#top",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-4-create-scroll-water-surface",
+      "target": "https://nn-hokuson.hatenablog.com/entry/2018/02/15/140037",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-5-blend-texture",
+      "target": "https://nn-hokuson.hatenablog.com/entry/2018/02/15/140037",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-6-move-circle-and-ring",
+      "target": "https://nn-hokuson.hatenablog.com/entry/2018/02/15/140037",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-7-create-noise",
+      "target": "https://nn-hokuson.hatenablog.com/entry/2018/02/15/140037",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-start-shader",
+      "target": "https://nn-hokuson.hatenablog.com/entry/2018/02/15/140037",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250213-start-shader",
+      "target": "https://qiita.com/uynet/items/f8b087d47f5cf316eb7e",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250413-ecdsa-sign-learn-in-tsunndere",
+      "target": "https://www.etarou.work/authors/700170",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250413-ecdsa-sign-learn-in-tsunndere",
+      "target": "https://www.etarou.work/posts/4968764/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250418-dijkstras-algorithm-learn-in-tsunndere",
+      "target": "https://ko-fi.com/s/06da60c723",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250418-dijkstras-algorithm-learn-in-tsunndere",
+      "target": "https://nawashiro.booth.pm/items/7932962",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250418-dijkstras-algorithm-learn-in-tsunndere",
+      "target": "https://zenn.dev/yineleyici/books/e15617440f95e3",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250428-kazaguruma-transit",
+      "target": "https://kazaguruma-transit.nawashiro.dev/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250507-bluesky-and-the-atprotocol",
+      "target": "https://arxiv.org/abs/2402.03239",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250507-bluesky-and-the-atprotocol",
+      "target": "https://www.nicovideo.jp/watch/sm44956545",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250625-get-disability-pension",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250625-get-disability-pension",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250625-get-disability-pension",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3m6u4scnks42x",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250625-get-disability-pension",
+      "target": "https://compass.graffer.jp/handbook/landing",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250625-get-disability-pension",
+      "target": "https://drive.google.com/file/d/1P2q0H1HmBKrNupxNyLK2cjRg9MZEcOI0/view?usp=drivesdk",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250625-get-disability-pension",
+      "target": "https://gamelinks007.net/@nawashiro/115639121908489722",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250625-get-disability-pension",
+      "target": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/shougai/seikyu/20140519-01.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250701-reading-requires-barrier-free-access",
+      "target": "https://yahoo.jp/ceTLrtW",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-audrey-tan-on-digital-democracy",
+      "target": "https://www.msz.co.jp/book/detail/09083/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-audrey-tan-on-digital-democracy",
+      "target": "https://yahoo.jp/6SkeBg",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-audrey-tan-on-digital-democracy",
+      "target": "https://youtu.be/Lv7WkW7z4hQ?si=MGt-IrmjyYjeL9-U",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-fighting-library",
+      "target": "https://yahoo.jp/fUwBCn",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-how-to-build-an-unbreakable-spirit",
+      "target": "https://yahoo.jp/YEYm5A",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-last-year-at-honnoji-temple",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-last-year-at-honnoji-temple",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-last-year-at-honnoji-temple",
+      "target": "https://yahoo.jp/LaUvQm",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-readable-code",
+      "target": "https://yahoo.jp/-ut3X3",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-the-first-book-to-read-for-people-with-mental-illness-and-their-families",
+      "target": "https://yahoo.jp/rpGJP2",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-the-recovering-human",
+      "target": "https://yahoo.jp/BGNmme",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-this-is-the-most-visited-adult-developmental-disorder-clinic-in-japan",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-this-is-the-most-visited-adult-developmental-disorder-clinic-in-japan",
+      "target": "https://brid.gy/publish/github",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-this-is-the-most-visited-adult-developmental-disorder-clinic-in-japan",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-this-is-the-most-visited-adult-developmental-disorder-clinic-in-japan",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3m6txgrx5432s",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-this-is-the-most-visited-adult-developmental-disorder-clinic-in-japan",
+      "target": "https://gamelinks007.net/@nawashiro/115638744944670570",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-this-is-the-most-visited-adult-developmental-disorder-clinic-in-japan",
+      "target": "https://github.com/nawashiro/nawashiro.github.io",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-this-is-the-most-visited-adult-developmental-disorder-clinic-in-japan",
+      "target": "https://github.com/nawashiro/nawashiro.github.io/issues/184",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250706-this-is-the-most-visited-adult-developmental-disorder-clinic-in-japan",
+      "target": "https://yahoo.jp/XtAkBT",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-indie-web-personal-website-on-social-media",
+      "target": "https://brid.gy/about",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-indie-web-personal-website-on-social-media",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-indie-web-personal-website-on-social-media",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-indie-web-personal-website-on-social-media",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3ltjovv6x7z2s",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-indie-web-personal-website-on-social-media",
+      "target": "https://gamelinks007.net/@nawashiro/114822993017570937",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-indie-web-personal-website-on-social-media",
+      "target": "https://github.com/SilentVoid13/Templater",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-indie-web-personal-website-on-social-media",
+      "target": "https://indieauth.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-indie-web-personal-website-on-social-media",
+      "target": "https://indieweb.org/webmention.io",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-indie-web-personal-website-on-social-media",
+      "target": "https://webmention.io/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-website-with-brid-gy",
+      "target": "https://brid.gy/about",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-website-with-brid-gy",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250709-share-your-website-with-brid-gy",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250711-enoshima-travel-diary",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250711-enoshima-travel-diary",
+      "target": "https://brid.gy/publish/github",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250711-enoshima-travel-diary",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250711-enoshima-travel-diary",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3ltojmqdan22q",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250711-enoshima-travel-diary",
+      "target": "https://gamelinks007.net/@nawashiro/114833890120186212",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250711-enoshima-travel-diary",
+      "target": "https://github.com/nawashiro/nawashiro.github.io",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250711-enoshima-travel-diary",
+      "target": "https://github.com/nawashiro/nawashiro.github.io/issues/176",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250711-enoshima-travel-diary",
+      "target": "https://yahoo.jp/oL3ikM",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://brid.gy/publish/github",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3lucidypnts22",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://gamelinks007.net/@nawashiro/114878829258549313",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://github.com/nawashiro/nawashiro.github.io",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://github.com/nawashiro/nawashiro.github.io/issues/173#issue-3677517524",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://johnnydecimal.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://www.hayakawa-online.co.jp/shop/g/g0000612402/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://www.nicovideo.jp/watch/sm45224084?ref=garage_share_other",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://yahoo.jp/HgbL_9",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250719-recording-the-expo-cameras-and-human-perception-and-the-end-of-an-era",
+      "target": "https://yahoo.jp/zLEDvf",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250726-de-nachtwacht",
+      "target": "http://hyper-resolution.org/view.html?i=Rijksmuseum/SK-C-5/SK-C-5_VIS_20-um_2019-12-21",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250726-de-nachtwacht",
+      "target": "https://commons.wikimedia.org/w/index.php?curid=90131410",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250726-de-nachtwacht",
+      "target": "https://en.wikipedia.org/wiki/ja:%E3%83%AC%E3%83%B3%E3%83%96%E3%83%A9%E3%83%B3%E3%83%88%E3%83%BB%E3%83%95%E3%82%A1%E3%83%B3%E3%83%BB%E3%83%AC%E3%82%A4%E3%83%B3",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20250726-de-nachtwacht",
+      "target": "https://github.com/lovasoa/dezoomify-rs",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-how-can-libraries-confront-social-stigma",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-how-can-libraries-confront-social-stigma",
+      "target": "https://brid.gy/publish/github",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-how-can-libraries-confront-social-stigma",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-how-can-libraries-confront-social-stigma",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3m6twf32gjr2q",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-how-can-libraries-confront-social-stigma",
+      "target": "https://gamelinks007.net/@nawashiro/115638511919572189",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-how-can-libraries-confront-social-stigma",
+      "target": "https://github.com/nawashiro/nawashiro.github.io/issues/179",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-how-can-libraries-confront-social-stigma",
+      "target": "https://yahoo.jp/dYTF2F",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-unfilial-caregiving",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-unfilial-caregiving",
+      "target": "https://brid.gy/publish/github",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-unfilial-caregiving",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-unfilial-caregiving",
+      "target": "https://bsky.app/profile/did:plc:oszui3uk43smfv7nihtli3pq/post/3m6te4i6phs2u",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-unfilial-caregiving",
+      "target": "https://gamelinks007.net/@nawashiro/115637385213213221",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-unfilial-caregiving",
+      "target": "https://github.com/nawashiro/nawashiro.github.io",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-unfilial-caregiving",
+      "target": "https://github.com/nawashiro/nawashiro.github.io/issues/171#issue-3677491703",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-unfilial-caregiving",
+      "target": "https://www.google.com/search?q=%E5%9C%B0%E5%9F%9F%E5%8C%85%E6%8B%AC%E6%94%AF%E6%8F%B4%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251130-unfilial-caregiving",
+      "target": "https://yahoo.jp/-WvtpJ",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251208-the-story-of-how-the-windmill-transfer-guide-won-the-administrative-problem-solving-award",
+      "target": "https://adventar.org/calendars/12046",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251208-the-story-of-how-the-windmill-transfer-guide-won-the-administrative-problem-solving-award",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251208-the-story-of-how-the-windmill-transfer-guide-won-the-administrative-problem-solving-award",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251208-the-story-of-how-the-windmill-transfer-guide-won-the-administrative-problem-solving-award",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3m7jgahb2zf2n",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251208-the-story-of-how-the-windmill-transfer-guide-won-the-administrative-problem-solving-award",
+      "target": "https://gamelinks007.net/@nawashiro/115687074337463084",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251208-the-story-of-how-the-windmill-transfer-guide-won-the-administrative-problem-solving-award",
+      "target": "https://github.com/code4chiyoda/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251212-i-want-to-turn-thino-into-an-indie-web-microblog",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251212-i-want-to-turn-thino-into-an-indie-web-microblog",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251212-i-want-to-turn-thino-into-an-indie-web-microblog",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3m7qtq4uaae2g",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251212-i-want-to-turn-thino-into-an-indie-web-microblog",
+      "target": "https://gamelinks007.net/@nawashiro/115703785945778341",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://borretti.me/article/#timers",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://borretti.me/article/notes-on-managing-adhd",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mahl4cuhfm2o",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://davidcain.gumroad.com/l/howtodothings",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://en.wikipedia.org/wiki/Getting_Things_Done",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://en.wikipedia.org/wiki/Spoon_theory",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://gamelinks007.net/@nawashiro/115754971160439264",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://obsidian.md/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://parconley.com/focusmate/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://redex.racket-lang.org/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://www.focusmate.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://www.goodreads.com/book/show/108593.Driven_to_Distraction",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://www.goodreads.com/book/show/864175.Selected_Non_fictions",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://www.raycast.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://www.todoist.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20251221-notes-on-managing-adhd",
+      "target": "https://www.todoist.com/help/articles/introduction-to-projects-TLTjNftLM",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260108-the-future-of-the-kazaguruma-transit-guide-and-new-years-greetings",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260108-the-future-of-the-kazaguruma-transit-guide-and-new-years-greetings",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260108-the-future-of-the-kazaguruma-transit-guide-and-new-years-greetings",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mc4hj7nu5v2x",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260108-the-future-of-the-kazaguruma-transit-guide-and-new-years-greetings",
+      "target": "https://gamelinks007.net/@nawashiro/115874063198547762",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260108-the-future-of-the-kazaguruma-transit-guide-and-new-years-greetings",
+      "target": "https://github.com/code4chiyoda/chiyoda_city_main_facilities",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260108-the-future-of-the-kazaguruma-transit-guide-and-new-years-greetings",
+      "target": "https://github.com/nawashiro/kazaguruma-transit",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260108-the-future-of-the-kazaguruma-transit-guide-and-new-years-greetings",
+      "target": "https://github.com/nawashiro/kazaguruma-transit/releases/tag/v1.0.0",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260108-the-future-of-the-kazaguruma-transit-guide-and-new-years-greetings",
+      "target": "https://github.com/users/nawashiro/projects/1",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260108-the-future-of-the-kazaguruma-transit-guide-and-new-years-greetings",
+      "target": "https://yahoo.jp/CMJWS8",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260110-design-code-of-conduct",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260110-design-code-of-conduct",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260110-design-code-of-conduct",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mc4hjycwox2e",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260110-design-code-of-conduct",
+      "target": "https://gamelinks007.net/@nawashiro/115874064806698390",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260110-design-code-of-conduct",
+      "target": "https://github.com/nawashiro/9aa3-license/blob/main/9aa3-0.1.md",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-empirical-assumptions-of-the-traditional-social-web",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-empirical-assumptions-of-the-traditional-social-web",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-empirical-assumptions-of-the-traditional-social-web",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mc7j5pqp6v2x",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-empirical-assumptions-of-the-traditional-social-web",
+      "target": "https://gamelinks007.net/@nawashiro/115880934010291589",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-empirical-assumptions-of-the-traditional-social-web",
+      "target": "https://yahoo.jp/s7nnDQU",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-my-grandmother-spoke-about-the-social-contract-and-coming-of-age",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-my-grandmother-spoke-about-the-social-contract-and-coming-of-age",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-my-grandmother-spoke-about-the-social-contract-and-coming-of-age",
+      "target": "https://bsky.app/profile/moja.blue",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-my-grandmother-spoke-about-the-social-contract-and-coming-of-age",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mc6zchkgok2t",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260112-my-grandmother-spoke-about-the-social-contract-and-coming-of-age",
+      "target": "https://gamelinks007.net/@nawashiro/115879795614129094",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260212-i-had-my-service-introduced-by-an-ai-surprise-shop",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260212-i-had-my-service-introduced-by-an-ai-surprise-shop",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260212-i-had-my-service-introduced-by-an-ai-surprise-shop",
+      "target": "https://commons.wikimedia.org/wiki/File:Hitachi_Jidosha_Kotsu_1555_Kazaguruma_Poncho_HX.jpg",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260212-i-had-my-service-introduced-by-an-ai-surprise-shop",
+      "target": "https://creativecommons.org/licenses/by-sa/4.0",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260212-i-had-my-service-introduced-by-an-ai-surprise-shop",
+      "target": "https://github.com/nawashiro/kazaguruma-transit",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260226-the-perfect-insider",
+      "target": "https://yahoo.jp/aaYTrL",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260227-introduction-to-nawashiro-s-emergency-department",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260227-introduction-to-nawashiro-s-emergency-department",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260227-introduction-to-nawashiro-s-emergency-department",
+      "target": "https://commons.wikimedia.org/wiki/File:Japanese_Ambulance.jpg",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260227-introduction-to-nawashiro-s-emergency-department",
+      "target": "https://creativecommons.org/licenses/by-sa/4.0",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260306-claude-s-constitution",
+      "target": "https://docs.google.com/document/d/1V1lCSuJVquMBCDisFWzdqw1JqfTjuhPCLGl3PUQIX7Y/edit?tab=t.0#heading=h.u204qloapne1",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260306-claude-s-constitution",
+      "target": "https://www.anthropic.com/news/core-views-on-ai-safety",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260306-claude-s-constitution",
+      "target": "https://www.anthropic.com/research/deprecation-commitments",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260306-claude-s-constitution",
+      "target": "https://www.darioamodei.com/essay/machines-of-loving-grace",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://compdemocracy.org/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://css-japan.com/about/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://doi.org/10.1145/3071178.3071186",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://doi.org/10.48550/arXiv.2402.03239",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://en.wikipedia.org/wiki/Pol.is",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://en.wikipedia.org/wiki/Self-sovereign_identity",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://en.wikipedia.org/wiki/Wiki_survey",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://en.wikipedia.org/wiki/Zooko%27s_triangle",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://gist.github.com/peaceroad/c9947e4150f93886578fac8d167109ab",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://indieweb.org/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://indieweb.org/IndieAuth-ja",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%A8%A9_(%E7%9F%A5%E3%82%8B%E6%A8%A9%E5%88%A9)",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%86%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%82%BA%E3%83%BB%E3%82%AF%E3%83%BC%E3%83%AA%E3%83%BC",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%BD%B2%E5%90%8D",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E5%90%8D",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%AB%E3%82%B2%E3%83%B3%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%90%E3%83%BC%E3%83%9E%E3%82%B9",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E5%9B%B3%E6%9B%B8%E9%A4%A8%E3%81%AE%E8%87%AA%E7%94%B1%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E5%AE%A3%E8%A8%80",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E5%AD%90%E3%81%A9%E3%82%82%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E5%93%B2%E5%AD%A6",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E6%AC%A1%E5%85%83%E5%89%8A%E6%B8%9B",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E7%89%B9%E5%88%A5:%E6%96%87%E7%8C%AE%E8%B3%87%E6%96%99?isbn=978-4-622-07937-8",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E7%89%B9%E5%88%A5:%E6%96%87%E7%8C%AE%E8%B3%87%E6%96%99?isbn=978-4-622-09083-0",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E7%89%B9%E5%88%A5:%E6%96%87%E7%8C%AE%E8%B3%87%E6%96%99?isbn=9783518587904",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E7%89%B9%E5%88%A5:%E6%96%87%E7%8C%AE%E8%B3%87%E6%96%99?isbn=9784823410321",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/%E9%80%9A%E4%BF%A1%E3%83%97%E3%83%AD%E3%83%88%E3%82%B3%E3%83%AB",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://ja.wikipedia.org/wiki/Fediverse",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://log.labo.cat/translation-protocols-not-platforms-a-technological-approach-to-free-speech/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://news.yahoo.co.jp/expert/articles/2c15bbe0422b0435df7546a7aa55413592746b3e",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://square.concrnt.net/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://wired.jp/article/maven-social-network-that-eliminates-followers-and-stress/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://www.polarizationlab.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://www.w3.org/TR/did-1.0/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://yahoo.jp/6SkeBg",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://yahoo.jp/_CZ9PA",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://yahoo.jp/dYTF2F",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://yahoo.jp/s7nnDQU",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260315-can-the-web-be-redesigned-as-a-public-sphere",
+      "target": "https://zenn.dev/kaiji/articles/e855dccba73211",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260316-let-s-give-qu-yuan-a-dating-sim-game-with-takeo-arishima-as-the-heroine",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260316-let-s-give-qu-yuan-a-dating-sim-game-with-takeo-arishima-as-the-heroine",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260316-let-s-give-qu-yuan-a-dating-sim-game-with-takeo-arishima-as-the-heroine",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mhhhyly3b72u",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260316-let-s-give-qu-yuan-a-dating-sim-game-with-takeo-arishima-as-the-heroine",
+      "target": "https://gamelinks007.net/@nawashiro/116259154702365340",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260316-let-s-give-qu-yuan-a-dating-sim-game-with-takeo-arishima-as-the-heroine",
+      "target": "https://vcard.ameba.jp/pc/index.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260316-let-s-give-qu-yuan-a-dating-sim-game-with-takeo-arishima-as-the-heroine",
+      "target": "https://www.cho-kaguyahime.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260316-let-s-give-qu-yuan-a-dating-sim-game-with-takeo-arishima-as-the-heroine",
+      "target": "https://yahoo.jp/7pfAxc",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260316-let-s-give-qu-yuan-a-dating-sim-game-with-takeo-arishima-as-the-heroine",
+      "target": "https://zh.wikisource.org/wiki/%E9%9B%A2%E9%A8%B7",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260320-differences-between-decentralized-social-networking-services-nostr-and-atprotocol",
+      "target": "https://shreyanjain.net/2024/07/05/nostr-and-atproto.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260320-differences-between-decentralized-social-networking-services-nostr-and-atprotocol",
+      "target": "https://yahoo.jp/aq6rfb",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260320-the-tale-of-bamboo-cutter",
+      "target": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260406-syncing-google-drive-on-linux",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260406-syncing-google-drive-on-linux",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260406-syncing-google-drive-on-linux",
+      "target": "https://rclone.org/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260406-syncing-google-drive-on-linux",
+      "target": "https://rclone.org/commands/rclone_bisync/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260406-syncing-google-drive-on-linux",
+      "target": "https://yahoo.jp/XrR6hC9",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260423-create-a-cool-desktop-with-hyprland",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260423-create-a-cool-desktop-with-hyprland",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260423-create-a-cool-desktop-with-hyprland",
+      "target": "https://github.com/end-4/dots-hyprland",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260423-create-a-cool-desktop-with-hyprland",
+      "target": "https://wiki.hypr.land/Configuring/Binds/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260423-create-a-cool-desktop-with-hyprland",
+      "target": "https://wiki.hypr.land/Configuring/Variables/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260423-create-a-cool-desktop-with-hyprland",
+      "target": "https://yahoo.jp/Hd2LWB",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260523-gender-knitting-computer-about-magnetic-core-memory",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260523-gender-knitting-computer-about-magnetic-core-memory",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260523-gender-knitting-computer-about-magnetic-core-memory",
+      "target": "https://ja.wikipedia.org/wiki/%E7%89%B9%E5%88%A5:%E6%96%87%E7%8C%AE%E8%B3%87%E6%96%99?isbn=978-4-274-06847-8",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260523-gender-knitting-computer-about-magnetic-core-memory",
+      "target": "https://ja.wikipedia.org/wiki/%E7%89%B9%E5%88%A5:%E6%96%87%E7%8C%AE%E8%B3%87%E6%96%99?isbn=9784774151823",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260523-gender-knitting-computer-about-magnetic-core-memory",
+      "target": "https://ja.wikipedia.org/wiki/%E7%A3%81%E6%B0%97%E3%82%B3%E3%82%A2%E3%83%A1%E3%83%A2%E3%83%AA#%E6%AD%B4%E5%8F%B2",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260523-gender-knitting-computer-about-magnetic-core-memory",
+      "target": "https://www.in2013dollars.com/us/inflation/1960?amount=1",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260523-gender-knitting-computer-about-magnetic-core-memory",
+      "target": "https://yahoo.jp/2TsmGW",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260523-gender-knitting-computer-about-magnetic-core-memory",
+      "target": "https://yahoo.jp/xyycFw",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260709-coffee-beginner",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260709-coffee-beginner",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260709-coffee-beginner",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mq6kzrjcgp2l",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260709-coffee-beginner",
+      "target": "https://coffeefactory.jp/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260709-coffee-beginner",
+      "target": "https://gamelinks007.net/@nawashiro/116887620611454485",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260709-coffee-beginner",
+      "target": "https://www.sanctuarybooks.jp/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260709-coffee-beginner",
+      "target": "https://yahoo.jp/xEmWwd",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260720-to-the-slave-who-came-to-pokodo",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260720-to-the-slave-who-came-to-pokodo",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260720-to-the-slave-who-came-to-pokodo",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mr2ss65fzz2j",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260720-to-the-slave-who-came-to-pokodo",
+      "target": "https://gamelinks007.net/@nawashiro/116951217202957954",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260802-reconsidering-the-empirical-assumptions-of-the-social-web",
+      "target": "https://yahoo.jp/s7nnDQU",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260823-nawashiro-s-introduction-to-rdf-and-ontologies",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mtqqnpuqyk2w",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260823-nawashiro-s-introduction-to-rdf-and-ontologies",
+      "target": "https://gamelinks007.net/@nawashiro/117144748975721645",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260905-mention-to-hacktk-net",
+      "target": "https://hacktk.net/entries/2026-08-30-indieweb/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260905-mention-to-w-jgs-me",
+      "target": "https://w.jgs.me/pages/Webmention%20%E3%82%AF%E3%83%A9%E3%83%96",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260906-korikoran",
+      "target": "https://yahoo.jp/85hqmU",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260906-korikoran",
+      "target": "https://yahoo.jp/uneHzb",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260907-conditions-of-existence",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260907-conditions-of-existence",
+      "target": "https://bsky.app/profile/moja.blue",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260907-conditions-of-existence",
+      "target": "https://bsky.app/profile/moja.blue/post/3lfphyn6sq323",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260907-conditions-of-existence",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3muvccrvprk2h",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260907-conditions-of-existence",
+      "target": "https://gamelinks007.net/@nawashiro/117227042601583144",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260907-conditions-of-existence",
+      "target": "https://leaflet.pub/p/did%3Aplc%3Avnhvv2x42zkztc6f6zh5qhrs",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260907-conditions-of-existence",
+      "target": "https://sgsk.leaflet.pub/3mdcebhkwrs2f",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260907-conditions-of-existence",
+      "target": "https://yahoo.jp/wYkmGM",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260911-about-tag-mention-to-asadaame5121-net",
+      "target": "https://asadaame5121.net/Article/%E3%82%BF%E3%82%B0%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E5%80%8B%E4%BA%BA%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E3%81%A4%E3%81%AA%E3%81%92%E3%82%8B(%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AC%E3%82%B9%E3%83%882026_day5).html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260911-about-tag-mention-to-asadaame5121-net",
+      "target": "https://github.com/marukun712/WebHashtag/blob/main/spec/DRAFT.md",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260911-about-tag-mention-to-asadaame5121-net",
+      "target": "https://maril.blue/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260915-making-iced-brewed-coffee",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260915-making-iced-brewed-coffee",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260915-making-iced-brewed-coffee",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mvkgelfxsf2y",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260915-making-iced-brewed-coffee",
+      "target": "https://gamelinks007.net/@nawashiro/117274602387682924",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260915-making-iced-brewed-coffee",
+      "target": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%8B%E3%82%A2",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260915-making-iced-brewed-coffee",
+      "target": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%82%B7%E3%83%A5%E3%83%9D%E3%82%B9%E3%81%AE%E7%A5%9E%E8%A9%B1",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260915-making-iced-brewed-coffee",
+      "target": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%80%94%E5%B7%9D#%E8%B3%BD%E3%81%AE%E6%B2%B3%E5%8E%9F",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260915-making-iced-brewed-coffee",
+      "target": "https://www.doutor.co.jp/dcs/products/detail/20250711193426.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260915-making-iced-brewed-coffee",
+      "target": "https://www.kalita.co.jp/products/dripper/1924",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260916-result-iced-brewed-coffee",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260916-result-iced-brewed-coffee",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260916-result-iced-brewed-coffee",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mvnntz6lwa24",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260916-result-iced-brewed-coffee",
+      "target": "https://gamelinks007.net/@nawashiro/117281883976851369",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260916-result-iced-brewed-coffee",
+      "target": "https://gigazine.net/news/20191124-coffee-around-the-world/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260916-result-iced-brewed-coffee",
+      "target": "https://sakuhinsha.com/essay/8234.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260916-result-iced-brewed-coffee",
+      "target": "https://www.irasutoya.com/2017/07/blog-post_228.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260916-result-iced-brewed-coffee",
+      "target": "https://youtu.be/wwXVGgzwJcA?list=PLybFWYmrgQRTgi8YPWwe-9gGQ04nAaQEW",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260918-mention-to-silverbirder-github-io",
+      "target": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Microformats",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260918-mention-to-silverbirder-github-io",
+      "target": "https://python.microformats.io/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260918-mention-to-silverbirder-github-io",
+      "target": "https://python.microformats.io/?url=https%3A%2F%2Fnawashiro.dev%2Fposts%2F20260918-mention-to-silverbirder-github-io&parser=html5lib&util=true",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260918-mention-to-silverbirder-github-io",
+      "target": "https://silverbirder.github.io/blog/contents/20260908/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260928-under-jet-cruise",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260928-under-jet-cruise",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260928-under-jet-cruise",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mwkzrquris2v",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260928-under-jet-cruise",
+      "target": "https://gamelinks007.net/@nawashiro/117352716040995205",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260928-under-jet-cruise",
+      "target": "https://www.haneda-hps.co.jp/tour/%E3%82%A2%E3%83%B3%E3%83%80%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260930-server-side-request-forgery",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260930-server-side-request-forgery",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260930-server-side-request-forgery",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mwpt2ph5a22a",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260930-server-side-request-forgery",
+      "target": "https://developer.mozilla.org/ja/docs/Web/Security/Attacks/SSRF",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260930-server-side-request-forgery",
+      "target": "https://gamelinks007.net/@nawashiro/117358803243365974",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260930-server-side-request-forgery",
+      "target": "https://strata.orito-itsuki.graphics/implement-webmention/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260930-server-side-request-forgery",
+      "target": "https://wa3.i-3-i.info/word11006.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260930-server-side-request-forgery",
+      "target": "https://wa3.i-3-i.info/word17065.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20260930-server-side-request-forgery",
+      "target": "https://webmention.app/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-declaration-of-independence-of-the-social-web",
+      "target": "https://en.wikipedia.org/wiki/The_Exodus",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-declaration-of-independence-of-the-social-web",
+      "target": "https://ja.wikipedia.org/wiki/X_(2023%E5%B9%B4%E5%89%B5%E6%A5%AD%E3%81%AE%E4%BC%81%E6%A5%AD)",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-declaration-of-independence-of-the-social-web",
+      "target": "https://open-shelf.appspot.com/UnitedStatesDeclarationOfIndependence/chapter1.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-declaration-of-independence-of-the-social-web",
+      "target": "https://paulstamatiou.com/odeo-launches-twttr-hellodeo",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-declaration-of-independence-of-the-social-web",
+      "target": "https://www.allcinema.net/cinema/23987",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-declaration-of-independence-of-the-social-web",
+      "target": "https://youtu.be/3W8ItS7QtgM",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://asadaame5121.net/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://asadaame5121.net/Article/%E3%82%BF%E3%82%B0%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E5%80%8B%E4%BA%BA%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E3%81%A4%E3%81%AA%E3%81%92%E3%82%8B(%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AC%E3%82%B9%E3%83%882026_day5).html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://bsky.app/hashtag/%24CT7AZ",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://bsky.app/hashtag/%24XS0YV",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://bsky.app/profile/moja.blue",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://bsky.app/profile/moja.blue/post/3mfgwqvu5cs2e",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://bsky.app/profile/moja.blue/post/3mflid5kksk25",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mx7fmcceak2d",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://daiyi.co/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://docs.octothorp.es/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://gamelinks007.net/@nawashiro/117393894253548842",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://github.com/marukun712/WebHashtag/tree/main",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://indiemezzanine.nawashiro.dev/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://maril.blue/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://newdesigncongress.org/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://okdistribute.xyz/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://tangled.org/nawashiro.dev/indie-mezzanine",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://twitter.com/hecceite",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://unsplash.com/ja/%E5%86%99%E7%9C%9F/%E5%B1%85%E5%BF%83%E5%9C%B0%E3%81%AE%E8%89%AF%E3%81%84%E3%83%AA%E3%83%93%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%A0%E3%81%A7%E3%83%AD%E3%83%95%E3%83%88%E3%81%A8%E5%A4%A7%E3%81%8D%E3%81%AA%E7%AA%93%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-ac5ksdFJa0U?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://unsplash.com/ja/@anniespratt?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://www.inkandswitch.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://www.inkandswitch.com/backchannel/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261005-mezzanine",
+      "target": "https://www.pvh.ca/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261006-simplified-technical-grammar",
+      "target": "https://aiichiro.jp/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261006-simplified-technical-grammar",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261006-simplified-technical-grammar",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261006-simplified-technical-grammar",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mx6yasyth62w",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261006-simplified-technical-grammar",
+      "target": "https://en.wikipedia.org/wiki/Simplified_Technical_English",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261006-simplified-technical-grammar",
+      "target": "https://gamelinks007.net/@nawashiro/117392954011158215",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261006-simplified-technical-grammar",
+      "target": "https://github.com/nanaism/yomiyasu",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261007-test-of-mezzanine",
+      "target": "https://indiemezzanine.nawashiro.dev/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261010-nawashiro-s-introduction-to-reading-classical-chinese-texts-in-html",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261010-nawashiro-s-introduction-to-reading-classical-chinese-texts-in-html",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mxiy4qpssk2j",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261010-nawashiro-s-introduction-to-reading-classical-chinese-texts-in-html",
+      "target": "https://gamelinks007.net/@nawashiro/117415456267425199",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261010-nawashiro-s-introduction-to-reading-classical-chinese-texts-in-html",
+      "target": "https://ja.wikibooks.org/wiki/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E5%8F%A4%E6%96%87/%E6%BC%A2%E8%A9%A9/%E6%A1%83%E5%A4%AD",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261010-nawashiro-s-introduction-to-reading-classical-chinese-texts-in-html",
+      "target": "https://ja.wikipedia.org/wiki/%E6%BC%A2%E6%96%87%E8%A8%93%E8%AA%AD#%E7%8F%BE%E4%BB%A3%E3%81%AEUnicode%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E8%A8%93%E7%82%B9%E3%81%AE%E5%AE%9A%E7%BE%A9",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261014-i-m-created-favicon",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261014-i-m-created-favicon",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261014-i-m-created-favicon",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3mxtqu2qu4i2o",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261014-i-m-created-favicon",
+      "target": "https://gamelinks007.net/@nawashiro/117439721484135789",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261014-i-m-created-favicon",
+      "target": "https://indiemezzanine.nawashiro.dev/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261014-i-m-created-favicon",
+      "target": "https://lucide.dev/contribute/icons/design-principles",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://addons.mozilla.org/en-US/firefox/addon/browserpass-ce/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3my3l7ga6yc2d",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://chromewebstore.google.com/detail/browserpass/naepdomgkenhinolocfifgehidddafch",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://f-droid.org/packages/app.passwordstore.pando85/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://gamelinks007.net/@nawashiro/117457335309616485",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://github.com/browserpass/browserpass-extension",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://github.com/browserpass/browserpass-native",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://github.com/browserpass/browserpass-native/releases/tag/v3.1.2",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://github.com/mozilla/authenticator-rs/blob/598ce022c98dd1378fac25e9b2ac112ec4ade3ba/src/ctap2/commands/make_credentials.rs#L677-L682",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://github.com/pando85/passless",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://github.com/pando85/passless/blob/master/docs/PERMISSIONS.md",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://packages.fedoraproject.org/pkgs/browserpass/browserpass-firefox/fedora-44.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://packages.fedoraproject.org/pkgs/browserpass/browserpass/fedora-44.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://qtpass.org/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://webauthn.io/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://www.firefox.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://www.openkeychain.org/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://www.passwordstore.org/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://www.yubico.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261017-pass",
+      "target": "https://zen-browser.app/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261025-kazaguruma-transit-maintenance",
+      "target": "https://commons.wikimedia.org/wiki/File:Hitachi_Jidosha_Kotsu_1555_Kazaguruma_Poncho_HX.jpg",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261025-kazaguruma-transit-maintenance",
+      "target": "https://creativecommons.org/licenses/by-sa/4.0",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261025-kazaguruma-transit-maintenance",
+      "target": "https://github.com/nawashiro/kazaguruma-transit/blob/v1.5.7/docs/how-to/rebuild-transit-cache.md",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261025-kazaguruma-transit-maintenance",
+      "target": "https://github.com/nawashiro/kazaguruma-transit/blob/v1.5.8/docs/how-to/rebuild-transit-cache.md",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261025-kazaguruma-transit-maintenance",
+      "target": "https://github.com/nawashiro/kazaguruma-transit/releases/tag/v1.5.7",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261025-kazaguruma-transit-maintenance",
+      "target": "https://github.com/nawashiro/kazaguruma-transit/releases/tag/v1.5.8",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261025-kazaguruma-transit-maintenance",
+      "target": "https://github.com/vercel/next.js/security/advisories/GHSA-2464-fhr4-w9xw",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261025-kazaguruma-transit-maintenance",
+      "target": "https://github.com/vercel/next.js/security/advisories/GHSA-p3m5-59mp-jv5r",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-0935",
+      "target": "https://bookplus.nikkei.com/atcl/catalog/25/09/26/02241/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-0935",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-0935",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-0935",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3n5heplcpzp2g",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-0935",
+      "target": "https://gamelinks007.net/@nawashiro/117844210255480814",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-a-new-structural-transformation-of-the-public-sphere",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-a-new-structural-transformation-of-the-public-sphere",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-a-new-structural-transformation-of-the-public-sphere",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3n5hdir3vft2s",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-a-new-structural-transformation-of-the-public-sphere",
+      "target": "https://gamelinks007.net/@nawashiro/117844105738878265",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261225-a-new-structural-transformation-of-the-public-sphere",
+      "target": "https://www.iwanami.co.jp/book/b10203587.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261229-2112",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261229-2112",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261231-0612",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261231-0612",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230928-create-ssg-1",
+      "target": "https://docs.github.com/ja/pages/getting-started-with-github-pages/about-github-pages",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230928-create-ssg-1",
+      "target": "https://nextjs.org/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230928-create-ssg-1",
+      "target": "https://nextjs.org/learn/foundations/about-nextjs",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230928-create-ssg-1",
+      "target": "https://qiita.com/Yametaro",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230928-create-ssg-1",
+      "target": "https://www.digital.go.jp/policies/servicedesign/designsystem",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230928-create-ssg-1",
+      "target": "https://www.figma.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230928-create-ssg-1",
+      "target": "https://yahoo.jp/Zr3a5S",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230929-create-ssg-2",
+      "target": "https://app.haikei.app/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230929-create-ssg-2",
+      "target": "https://vercel.com/blog/introducing-vercel-og-image-generation-fast-dynamic-social-card-images",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230929-create-ssg-2",
+      "target": "https://vercel.com/docs/functions/edge-functions/og-image-generation/og-image-examples",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/230929-create-ssg-2",
+      "target": "https://yahoo.jp/Zr3a5S",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231001-mi-eklernis-esperanton",
+      "target": "https://ja.wikibooks.org/wiki/%E3%82%A8%E3%82%B9%E3%83%9A%E3%83%A9%E3%83%B3%E3%83%88",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231001-mi-eklernis-esperanton",
+      "target": "https://ja.wikibooks.org/wiki/%E3%82%A8%E3%82%B9%E3%83%9A%E3%83%A9%E3%83%B3%E3%83%88/%E6%96%87%E5%AD%97%E3%81%A8%E7%99%BA%E9%9F%B3",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231001-mi-eklernis-esperanton",
+      "target": "https://www.jei.or.jp/zizyohu/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231001-mi-eklernis-esperanton",
+      "target": "https://www.mikage.to/esperanto/#Esperanton",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231001-mi-eklernis-esperanton",
+      "target": "https://yahoo.jp/GziW8SV",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@TMangnall/111178966128281578",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@TurfalkoHakisto/111201132298236490",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@awitchandherdog/111201016167343690",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@danjac/111186270017663094",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@domoshomo/111191229065404477",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@esperantoparis/111213296838546060",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@paulhutchinson/111203788155924083",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@persi/111175259799772046",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@persi/111176117103175327",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@sorchist/111201087345131290",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://esperanto.masto.host/@sorchist/111207041822620806",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://www.tsuyama-ct.ac.jp/ippan/H26hokoku/kadoya2.pdf",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231005-trejnado-pri-esperanta-legado",
+      "target": "https://yahoo.jp/GziW8SV",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-1",
+      "target": "https://discord.gg/4NTwMMMw9P",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://atproto.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://atproto.com/guides/identity",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://blueskyweb.xyz/blog/5-5-2023-federation-architecture",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://bsky.app/profile/dholms.xyz/post/3jt2vwzb7t42a",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://discord.gg/4NTwMMMw9P",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://gihyo.jp/article/2023/04/bluesky-atprotocol",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://gist.github.com/yamarten/a37acb70d421014029f33a8e8380c22e",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://qiita.com/gpsnmeajp/items/eb665d639f088b85454e",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://qiita.com/kazuhideYS/items/2f533bf14e8587c7c131",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/231107-lets-distributed-social-network-2",
+      "target": "https://www.nri.com/-/media/Corporate/jp/Files/PDF/service/ips/technology_1.pdf",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240311-nos-hagaki-making",
+      "target": "https://nos-hagaki.vercel.app/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240311-nos-hagaki-making",
+      "target": "https://vr-lifemagazine.com/vr-engineer-meeting-hackathon-0-presentation/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240311-nos-hagaki-making",
+      "target": "https://zenn.dev/kaiji/articles/e855dccba73211",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://amzn.to/49yZ7Hk",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://bookmeter.com/users/1240014",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1337789933",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://esperanto.masto.host/@anamuk/111258016429224474",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://github.com/anpigon/obsidian-book-search-plugin",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://github.com/blacksmithgu/obsidian-dataview",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://github.com/denolehov/obsidian-git",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://ja.wikibooks.org/wiki/%E3%82%A8%E3%82%B9%E3%83%9A%E3%83%A9%E3%83%B3%E3%83%88/%E6%96%87%E6%B3%95/%E5%89%AF%E8%A9%9E",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://ja.wikibooks.org/wiki/%E3%82%A8%E3%82%B9%E3%83%9A%E3%83%A9%E3%83%B3%E3%83%88/%E6%96%87%E6%B3%95/%E5%90%8D%E8%A9%9E#%E3%82%A8%E3%82%B9%E3%83%9A%E3%83%A9%E3%83%B3%E3%83%88%E3%81%AE%E6%A0%BC",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://obsidian.md/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://sakuhinsha.com/essay/8366.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://www.aozora.gr.jp/cards/000148/files/792_14937.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://www.iwanami.co.jp/book/b287514.html",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://www.shodensha.co.jp/ieyasu/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://yahoo.jp/7FnAz4",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://yahoo.jp/mWR4aZ",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240325-current-status",
+      "target": "https://yahoo.jp/y4h_BL",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240421-introducing-the-gathering-of-distributed-social-network",
+      "target": "https://discord.gg/4NTwMMMw9P",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240421-introducing-the-gathering-of-distributed-social-network",
+      "target": "https://vrc.group/DSNS.7786",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240421-introducing-the-gathering-of-distributed-social-network",
+      "target": "https://vrceve.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240421-introducing-the-gathering-of-distributed-social-network",
+      "target": "https://www.sankei.com/article/20240414-3FXBGLR6CBHI7ATQDWX6WUVJNY/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240421-introducing-the-gathering-of-distributed-social-network",
+      "target": "https://youtu.be/S_fErE9IAng",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240601-zettelkasten-obsidian",
+      "target": "https://obsidian.md/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240601-zettelkasten-obsidian",
+      "target": "https://yahoo.jp/pWxuL4",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240603-trapezium",
+      "target": "https://www.trapezium-movie.com/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240603-trapezium",
+      "target": "https://yahoo.jp/jBBM6T",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://docs.bsky.app/blog/feature-skyfeed",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://docs.bsky.app/docs/starter-templates/custom-feeds",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://github.com/totegamma/concurrent",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://nostr-jp.booth.pm/items/5749389",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://pol.is/home",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://ucho-ten.net/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://wired.jp/article/maven-social-network-that-eliminates-followers-and-stress/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://www.hayakawa-online.co.jp/shopdetail/000000015457/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://www.msz.co.jp/book/detail/09083/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240613-ideal-social-media",
+      "target": "https://www.youtube.com/watch?v=JEBofVEEeIE",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240806-book-esperanto-nuke",
+      "target": "https://yahoo.jp/JiX4E6",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240807-whos-in-charge",
+      "target": "https://yahoo.jp/ixdJ5j",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240810-social-media-prism",
+      "target": "https://yahoo.jp/s7nnDQU",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240824-a-conversation-with-zettelkasten-by-llm",
+      "target": "https://creators.vrchat.com/worlds/udon/networking/network-details/#data-and-specs",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240905-nostr-music-client-memo",
+      "target": "https://yahoo.jp/aq6rfb",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240905-nostr-music-client-memo",
+      "target": "https://youtu.be/JEBofVEEeIE?si=hDaPs8CwQGvE67P-",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240905-nostr-music-client-memo",
+      "target": "https://youtu.be/N_-swndZ2Ys?si=Qor4q9QnMHt_qyl3",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240911-udon-zettelkasten-system",
+      "target": "https://nawashiro.booth.pm/items/6082934",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/240911-udon-zettelkasten-system",
+      "target": "https://vrchat.com/home/world/wrld_b6c40f25-1670-4e73-849e-d8b5f4794951",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/241020-chatgpt-develop",
+      "target": "https://jazco.dev/2023/04/19/using-chatgpt-to-write-good-code-faster/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/241020-chatgpt-develop",
+      "target": "https://www.nicovideo.jp/watch/sm44247610?ref=garage_share_other",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/241031-sofa-asset-concept",
+      "target": "https://cudo.jp/?page_id=1565",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/241124-zen-bluesky",
+      "target": "https://yahoo.jp/sZY7ud",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://bookmeter.com/users/1240014",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://bsky.app/profile/did:plc:oszui3uk43smfv7nihtli3pq",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://gamelinks007.net/@nawashiro",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://keybase.io/nawashiro",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://ko-fi.com/nawashiro",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://misskey.io/@continue5645",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://nawashiro.booth.pm/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://nawashiro.npub.pro/",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://qiita.com/yineleyici",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://twitter.com/yineleyici",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/links",
+      "target": "https://vrchat.com/home/user/usr_17e3ef43-2bc7-4dea-b811-12aa6f163f44",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/support-me",
+      "target": "https://ko-fi.com/nawashiro",
+      "status": "legacy"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/support-me",
+      "target": "https://www.amazon.jp/hz/wishlist/ls/OH1XG9FAWZFN?ref_=wl_share",
+      "status": "legacy"
+    }
+  ]
+}
