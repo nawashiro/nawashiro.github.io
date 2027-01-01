@@ -2417,6 +2417,28 @@
       "status": "legacy"
     },
     {
+      "source": "https://nawashiro.dev/posts/20261231-0612",
+      "target": "https://bsky.app/profile/nawashiro.dev/post/3n5w6i62mws2n",
+      "status": "unsupported"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20261231-0612",
+      "target": "https://gamelinks007.net/@nawashiro/117877529302545024",
+      "status": "unsupported"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20270101-1401",
+      "target": "https://brid.gy/publish/bluesky",
+      "status": "delivered",
+      "endpoint": "https://brid.gy/publish/webmention"
+    },
+    {
+      "source": "https://nawashiro.dev/posts/20270101-1401",
+      "target": "https://brid.gy/publish/mastodon",
+      "status": "delivered",
+      "endpoint": "https://brid.gy/publish/webmention"
+    },
+    {
       "source": "https://nawashiro.dev/posts/230928-create-ssg-1",
       "target": "https://docs.github.com/ja/pages/getting-started-with-github-pages/about-github-pages",
       "status": "legacy"
